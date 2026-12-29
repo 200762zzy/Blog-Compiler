@@ -2,6 +2,8 @@
 
 # Blog Compiler
 
+[English](README.en.md) | 简体中文
+
 📝 Typora 笔记 → AI 改写 → 图片上传 → 一键发布 CSDN / 掘金 / 博客园
 
 [![GitHub release](https://img.shields.io/github/v/release/200762zzy/Blog-Compiler?style=flat-square)](https://github.com/200762zzy/Blog-Compiler/releases)
